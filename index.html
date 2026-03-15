@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classic Snake Game</title>
+  <!-- Link to CSS styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Main game wrapper -->
+<div class="game-wrap">
+  <div class="header-row">
+    <div>
+      <p class="game-subtitle">Retro Arcade</p>
+      <h1>Snake: Grid Runner</h1>
+      <p class="game-instructions">Eat food to grow. Avoid obstacles and your tail. Wrap through walls!</p>
+    </div>
+    <div class="hud-top">
+      <span id="score">Score: 0</span>
+      <label for="difficulty" class="difficulty-label">Difficulty:</label>
+      <select id="difficulty" class="difficulty-select">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+      <button id="restart">Restart</button>
+    </div>
+  </div>
+  <div id="gameArea" class="game-area"></div>
+  <div class="footer-help">
+    <p>Controls: Arrow keys or WASD | Restart: button</p>
+  </div>
+</div>
+<!-- Game logic script -->
+<script src="script.js"></script>
+</body>
+</html>
